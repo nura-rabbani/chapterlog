@@ -1339,4 +1339,33 @@ ${fb.rec || "[Compare to 1–2 books or shows]"}
     } else {
       timerInterval = setInterval(() => {
         timerSeconds++;
-        document.getElementById("timerDisplay").
+        document.getElementById("timerDisplay").textContent =
+          `${String(Math.floor(timerSeconds / 60)).padStart(2, "0")}:${String(timerSeconds % 60).padStart(2, "0")}`;
+      }, 1000);
+      btn.textContent = "Pause";
+    }
+  }
+  function saveTimerSession() {
+    const mins = Math.max(1, Math.round(timerSeconds / 60));
+    state.timerMinutes += mins; timerSeconds = 0;
+    document.getElementById("timerDisplay").textContent = "00:00";
+    if (timerInterval) { clearInterval(timerInterval); timerInterval = null; }
+    document.getElementById("timerToggleBtn").textContent = "Start Session";
+    persist(`Added ${mins}m to reading time`);
+    renderAll();
+  }
+  function exportBackup() {
+    const url = URL.createObjectURL(new Blob([JSON.stringify(state, null, 2)], { type: "application/json" }));
+    const a = document.createElement("a"); a.href = url; a.download = "chapterlog-backup.json"; a.click();
+    URL.revokeObjectURL(url);
+    showToast("Backup exported");
+  }
+  function escapeHtml(str) {
+    return String(str || "").replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
+  }
+
+  document.getElementById("saveStatusBtn").textContent = `✓ Saved ${state.lastSaved}`;
+  renderAll();
+</script>
+</body>
+</html>
