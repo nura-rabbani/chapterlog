@@ -34,11 +34,7 @@
       min-height: 100vh;
     }
 
-    /* App Shell */
-    .app-shell {
-      display: flex;
-      min-height: 100vh;
-    }
+    .app-shell { display: flex; min-height: 100vh; }
 
     /* Sidebar */
     .sidebar {
@@ -53,623 +49,242 @@
       flex-shrink: 0;
       z-index: 30;
     }
-    .sidebar-top {
-      padding: 16px 16px 12px;
-      border-bottom: 1px solid var(--border);
-    }
-    .brand-row {
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      margin-bottom: 14px;
-    }
-    .brand {
-      display: flex;
-      align-items: center;
-      gap: 9px;
-      cursor: pointer;
-    }
+    .sidebar-top { padding: 16px 16px 12px; border-bottom: 1px solid var(--border); }
+    .brand-row { display: flex; align-items: center; justify-content: space-between; margin-bottom: 14px; }
+    .brand { display: flex; align-items: center; gap: 9px; cursor: pointer; }
     .brand-icon {
-      width: 30px;
-      height: 30px;
-      border-radius: 9px;
-      background: var(--accent);
-      color: #fff;
-      font-family: Georgia, serif;
-      font-weight: 700;
-      display: grid;
-      place-items: center;
-      font-size: 1rem;
+      width: 30px; height: 30px; border-radius: 9px; background: var(--accent); color: #fff;
+      font-family: Georgia, serif; font-weight: 700; display: grid; place-items: center; font-size: 1rem;
     }
-    .brand-text strong {
-      display: block;
-      font-family: Georgia, serif;
-      font-size: 1.05rem;
-      line-height: 1.1;
-    }
-    .brand-text span {
-      font-size: 0.65rem;
-      letter-spacing: 0.08em;
-      color: var(--muted);
-      text-transform: uppercase;
-      font-weight: 600;
-    }
-    .streak-pill {
-      background: #fff3e2;
-      color: #b45d09;
-      font-size: 0.75rem;
-      font-weight: 700;
-      padding: 4px 8px;
-      border-radius: 999px;
-    }
+    .brand-text strong { display: block; font-family: Georgia, serif; font-size: 1.05rem; line-height: 1.1; }
+    .brand-text span { font-size: 0.65rem; letter-spacing: 0.08em; color: var(--muted); text-transform: uppercase; font-weight: 600; }
+    .streak-pill { background: #fff3e2; color: #b45d09; font-size: 0.74rem; font-weight: 700; padding: 4px 8px; border-radius: 999px; }
 
     .profile-box {
-      display: flex;
-      align-items: center;
-      gap: 10px;
-      padding: 8px 10px;
-      border-radius: 12px;
-      background: var(--surface-soft);
-      margin-bottom: 12px;
-      cursor: pointer;
+      display: flex; align-items: center; gap: 10px; padding: 8px 10px; border-radius: 12px;
+      background: var(--surface-soft); margin-bottom: 12px; cursor: pointer;
     }
     .profile-avatar {
-      width: 34px;
-      height: 34px;
-      border-radius: 50%;
-      background: var(--accent);
-      color: #fff;
-      display: grid;
-      place-items: center;
-      font-size: 1rem;
-      flex-shrink: 0;
+      width: 34px; height: 34px; border-radius: 50%; background: var(--accent); color: #fff;
+      display: grid; place-items: center; font-size: 1rem; flex-shrink: 0;
     }
     .profile-info { flex: 1; min-width: 0; }
     .profile-info strong { display: block; font-size: 0.85rem; }
     .profile-info span { font-size: 0.72rem; color: var(--muted); }
 
     .btn {
-      font: inherit;
-      font-size: 0.85rem;
-      font-weight: 600;
-      border-radius: 10px;
-      border: 1px solid var(--border);
-      background: var(--surface);
-      color: var(--text);
-      padding: 8px 13px;
-      cursor: pointer;
-      display: inline-flex;
-      align-items: center;
-      justify-content: center;
-      gap: 6px;
-      transition: 0.15s;
+      font: inherit; font-size: 0.84rem; font-weight: 600; border-radius: 10px;
+      border: 1px solid var(--border); background: var(--surface); color: var(--text);
+      padding: 8px 13px; cursor: pointer; display: inline-flex; align-items: center; justify-content: center; gap: 6px;
+      transition: 0.15s; text-decoration: none;
     }
     .btn:hover { background: var(--surface-soft); }
-    .btn-primary {
-      background: var(--accent);
-      color: #fff;
-      border-color: var(--accent);
-    }
+    .btn-primary { background: var(--accent); color: #fff; border-color: var(--accent); }
     .btn-primary:hover { background: var(--accent-hover); }
-    .btn-danger {
-      color: var(--danger);
-      background: #fef3f2;
-      border-color: #f4c7c3;
-    }
+    .btn-danger { color: var(--danger); background: #fef3f2; border-color: #f4c7c3; }
     .btn-full { width: 100%; }
+    .btn-sm { padding: 5px 10px; font-size: 0.78rem; }
 
-    .mini-nav {
-      display: grid;
-      grid-template-columns: repeat(4, 1fr);
-      gap: 6px;
-      margin-top: 12px;
-    }
+    .mini-nav { display: grid; grid-template-columns: repeat(4, 1fr); gap: 6px; margin-top: 12px; }
     .mini-nav-btn {
-      border: 1px solid var(--border);
-      background: var(--surface);
-      border-radius: 10px;
-      padding: 7px 4px;
-      font-size: 0.7rem;
-      font-weight: 600;
-      color: var(--muted);
-      cursor: pointer;
-      display: flex;
-      flex-direction: column;
-      align-items: center;
-      gap: 2px;
+      border: 1px solid var(--border); background: var(--surface); border-radius: 10px;
+      padding: 7px 4px; font-size: 0.7rem; font-weight: 600; color: var(--muted);
+      cursor: pointer; display: flex; flex-direction: column; align-items: center; gap: 2px;
     }
-    .mini-nav-btn.active {
-      border-color: var(--accent);
-      background: var(--accent-soft);
-      color: var(--accent);
-    }
+    .mini-nav-btn.active { border-color: var(--accent); background: var(--accent-soft); color: var(--accent); }
 
-    .sidebar-filters {
-      padding: 12px 16px 8px;
-      border-bottom: 1px solid var(--border);
-    }
+    .sidebar-filters { padding: 12px 16px 8px; border-bottom: 1px solid var(--border); }
     .search-input {
-      width: 100%;
-      padding: 8px 11px;
-      border-radius: 10px;
-      border: 1px solid var(--border);
-      background: var(--surface-soft);
-      font: inherit;
-      font-size: 0.83rem;
-      margin-bottom: 10px;
+      width: 100%; padding: 8px 11px; border-radius: 10px; border: 1px solid var(--border);
+      background: var(--surface-soft); font: inherit; font-size: 0.83rem; margin-bottom: 10px;
     }
-    .status-pills, .tag-pills {
-      display: flex;
-      gap: 5px;
-      overflow-x: auto;
-      padding-bottom: 4px;
-    }
+    .status-pills, .tag-pills { display: flex; gap: 5px; overflow-x: auto; padding-bottom: 4px; }
     .pill {
-      border: none;
-      background: var(--surface-soft);
-      color: var(--muted);
-      font-size: 0.73rem;
-      font-weight: 600;
-      padding: 4px 9px;
-      border-radius: 999px;
-      cursor: pointer;
-      white-space: nowrap;
+      border: none; background: var(--surface-soft); color: var(--muted); font-size: 0.72rem;
+      font-weight: 600; padding: 4px 9px; border-radius: 999px; cursor: pointer; white-space: nowrap;
     }
-    .pill.active {
-      background: var(--accent);
-      color: #fff;
-    }
+    .pill.active { background: var(--accent); color: #fff; }
 
-    .sidebar-list {
-      flex: 1;
-      overflow-y: auto;
-      padding: 10px 12px;
-    }
+    .sidebar-list { flex: 1; overflow-y: auto; padding: 10px 12px; }
     .sidebar-book {
-      display: flex;
-      gap: 10px;
-      padding: 9px;
-      border-radius: 12px;
-      cursor: pointer;
-      margin-bottom: 6px;
-      border: 1px solid transparent;
+      display: flex; gap: 10px; padding: 9px; border-radius: 12px; cursor: pointer;
+      margin-bottom: 6px; border: 1px solid transparent;
     }
     .sidebar-book:hover { background: var(--surface-soft); }
-    .sidebar-book.active {
-      background: var(--accent-soft);
-      border-color: #c5ded2;
-    }
+    .sidebar-book.active { background: var(--accent-soft); border-color: #c5ded2; }
     .mini-cover {
-      width: 36px;
-      height: 48px;
-      border-radius: 7px;
-      display: grid;
-      place-items: center;
-      color: #fff;
-      font-size: 1.15rem;
-      flex-shrink: 0;
-      background-size: cover;
-      background-position: center;
+      width: 36px; height: 48px; border-radius: 7px; display: grid; place-items: center;
+      color: #fff; font-size: 1.15rem; flex-shrink: 0; background-size: cover; background-position: center;
     }
     .sidebar-book-meta { flex: 1; min-width: 0; }
-    .sidebar-book-meta strong {
-      display: block;
-      font-family: Georgia, serif;
-      font-size: 0.84rem;
-      white-space: nowrap;
-      overflow: hidden;
-      text-overflow: ellipsis;
-    }
-    .sidebar-book-meta span {
-      display: block;
-      font-size: 0.74rem;
-      color: var(--muted);
-    }
+    .sidebar-book-meta strong { display: block; font-family: Georgia, serif; font-size: 0.84rem; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+    .sidebar-book-meta span { display: block; font-size: 0.73rem; color: var(--muted); }
 
     .sidebar-footer {
-      padding: 10px 16px;
-      border-top: 1px solid var(--border);
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      font-size: 0.75rem;
-      color: var(--muted);
-      background: #faf8f4;
+      padding: 10px 16px; border-top: 1px solid var(--border); display: flex;
+      justify-content: space-between; align-items: center; font-size: 0.75rem; color: var(--muted); background: #faf8f4;
     }
 
     /* Main Content */
-    .main-wrap {
-      flex: 1;
-      min-width: 0;
-      display: flex;
-      flex-direction: column;
-    }
-    .topbar {
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      gap: 10px;
-      padding: 14px 24px;
-    }
+    .main-wrap { flex: 1; min-width: 0; display: flex; flex-direction: column; }
+    .topbar { display: flex; align-items: center; justify-content: space-between; gap: 10px; padding: 14px 24px; }
     .mobile-menu-btn { display: none; }
-    .topbar-right {
-      display: flex;
-      align-items: center;
-      gap: 8px;
-      margin-left: auto;
-    }
-    .saved-btn {
-      background: var(--accent-soft);
-      color: var(--accent);
-      border-color: #bfd9cc;
-      font-size: 0.8rem;
-      padding: 6px 11px;
-    }
-    .saved-btn.saving {
-      background: #fff3e2;
-      color: #9c5209;
-      border-color: #f0d2a0;
-    }
+    .topbar-right { display: flex; align-items: center; gap: 8px; margin-left: auto; }
+    .saved-btn { background: var(--accent-soft); color: var(--accent); border-color: #bfd9cc; font-size: 0.8rem; padding: 6px 11px; }
+    .saved-btn.saving { background: #fff3e2; color: #9c5209; border-color: #f0d2a0; }
 
-    .content {
-      max-width: 980px;
-      width: 100%;
-      margin: 0 auto;
-      padding: 0 24px 96px;
-    }
+    .content { max-width: 980px; width: 100%; margin: 0 auto; padding: 0 24px 96px; }
     .view { display: none; }
     .view.active { display: block; }
 
     /* Hero Card */
     .hero-card {
-      background: var(--surface);
-      border: 1px solid var(--border);
-      border-radius: 20px;
-      padding: 22px;
-      display: flex;
-      gap: 22px;
-      align-items: center;
-      box-shadow: var(--shadow);
-      margin-bottom: 26px;
-      flex-wrap: wrap;
+      background: var(--surface); border: 1px solid var(--border); border-radius: 20px; padding: 22px;
+      display: flex; gap: 22px; align-items: center; box-shadow: var(--shadow); margin-bottom: 26px; flex-wrap: wrap;
     }
     .hero-cover {
-      width: 104px;
-      height: 144px;
-      border-radius: 12px;
-      display: grid;
-      place-items: center;
-      font-size: 2.8rem;
-      color: #fff;
-      flex-shrink: 0;
-      background-size: cover;
-      background-position: center;
+      width: 104px; height: 144px; border-radius: 12px; display: grid; place-items: center;
+      font-size: 2.8rem; color: #fff; flex-shrink: 0; background-size: cover; background-position: center;
     }
     .hero-body { flex: 1; min-width: 220px; }
-    .badge-row {
-      display: flex;
-      gap: 8px;
-      align-items: center;
-      flex-wrap: wrap;
-      margin-bottom: 8px;
-    }
+    .badge-row { display: flex; gap: 8px; align-items: center; flex-wrap: wrap; margin-bottom: 8px; }
     .status-tag {
-      background: var(--accent-soft);
-      color: var(--accent);
-      font-size: 0.7rem;
-      font-weight: 700;
-      letter-spacing: 0.05em;
-      text-transform: uppercase;
-      padding: 4px 10px;
-      border-radius: 999px;
+      background: var(--accent-soft); color: var(--accent); font-size: 0.7rem; font-weight: 700;
+      letter-spacing: 0.05em; text-transform: uppercase; padding: 4px 10px; border-radius: 999px;
     }
-    .hero-title {
-      font-family: Georgia, serif;
-      font-size: 1.75rem;
-      line-height: 1.2;
-      margin-bottom: 4px;
-    }
-    .muted { color: var(--muted); font-size: 0.88rem; }
-    .progress-row {
-      display: flex;
-      justify-content: space-between;
-      font-size: 0.82rem;
-      color: var(--muted);
-      margin-top: 12px;
-    }
-    .progress-bar-bg {
-      height: 8px;
-      border-radius: 999px;
-      background: var(--surface-soft);
-      overflow: hidden;
-      margin: 6px 0 14px;
-    }
-    .progress-bar-fill {
-      height: 100%;
-      background: var(--accent);
-      transition: width 0.25s;
-    }
+    .hero-title { font-family: Georgia, serif; font-size: 1.75rem; line-height: 1.2; margin-bottom: 4px; }
+    .muted { color: var(--muted); font-size: 0.87rem; }
+    .progress-row { display: flex; justify-content: space-between; font-size: 0.82rem; color: var(--muted); margin-top: 12px; }
+    .progress-bar-bg { height: 8px; border-radius: 999px; background: var(--surface-soft); overflow: hidden; margin: 6px 0 14px; }
+    .progress-bar-fill { height: 100%; background: var(--accent); transition: width 0.25s; }
 
     /* Bookshelf */
-    .shelf-header {
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      gap: 12px;
-      margin-bottom: 14px;
-    }
-    .shelf-header h2 {
-      font-family: Georgia, serif;
-      font-size: 1.35rem;
-    }
-    .view-toggle {
-      display: inline-flex;
-      background: var(--surface);
-      border: 1px solid var(--border);
-      border-radius: 10px;
-      padding: 3px;
-    }
-    .view-toggle button {
-      border: none;
-      background: transparent;
-      padding: 5px 12px;
-      border-radius: 7px;
-      font-size: 0.8rem;
-      font-weight: 600;
-      color: var(--muted);
-      cursor: pointer;
-    }
-    .view-toggle button.active {
-      background: var(--accent);
-      color: #fff;
-    }
+    .shelf-header { display: flex; justify-content: space-between; align-items: center; gap: 12px; margin-bottom: 14px; }
+    .shelf-header h2 { font-family: Georgia, serif; font-size: 1.35rem; }
+    .view-toggle { display: inline-flex; background: var(--surface); border: 1px solid var(--border); border-radius: 10px; padding: 3px; }
+    .view-toggle button { border: none; background: transparent; padding: 5px 12px; border-radius: 7px; font-size: 0.8rem; font-weight: 600; color: var(--muted); cursor: pointer; }
+    .view-toggle button.active { background: var(--accent); color: #fff; }
 
-    .book-grid {
-      display: grid;
-      grid-template-columns: repeat(auto-fill, minmax(210px, 1fr));
-      gap: 16px;
-    }
-    .book-grid.list-mode {
-      grid-template-columns: 1fr;
-    }
+    .book-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(210px, 1fr)); gap: 16px; }
+    .book-grid.list-mode { grid-template-columns: 1fr; }
     .book-card {
-      background: var(--surface);
-      border: 1px solid var(--border);
-      border-radius: var(--radius);
-      overflow: hidden;
-      box-shadow: var(--shadow);
-      cursor: pointer;
-      display: flex;
-      flex-direction: column;
-      transition: transform 0.15s;
+      background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius);
+      overflow: hidden; box-shadow: var(--shadow); cursor: pointer; display: flex; flex-direction: column; transition: transform 0.15s;
     }
     .book-card:hover { transform: translateY(-2px); }
-    .book-grid.list-mode .book-card {
-      flex-direction: row;
-      align-items: center;
-    }
+    .book-grid.list-mode .book-card { flex-direction: row; align-items: center; }
     .card-cover {
-      height: 155px;
-      display: grid;
-      place-items: center;
-      font-size: 3rem;
-      color: #fff;
-      position: relative;
-      background-size: cover;
-      background-position: center;
+      height: 155px; display: grid; place-items: center; font-size: 3rem; color: #fff;
+      position: relative; background-size: cover; background-position: center;
     }
-    .book-grid.list-mode .card-cover {
-      width: 90px;
-      height: 110px;
-      flex-shrink: 0;
-      font-size: 2rem;
-    }
+    .book-grid.list-mode .card-cover { width: 90px; height: 110px; flex-shrink: 0; font-size: 2rem; }
     .cover-pill {
-      position: absolute;
-      top: 10px;
-      left: 10px;
-      background: rgba(0, 0, 0, 0.35);
-      backdrop-filter: blur(4px);
-      color: #fff;
-      font-size: 0.7rem;
-      font-weight: 600;
-      padding: 3px 8px;
-      border-radius: 999px;
+      position: absolute; top: 10px; left: 10px; background: rgba(0, 0, 0, 0.35); backdrop-filter: blur(4px);
+      color: #fff; font-size: 0.7rem; font-weight: 600; padding: 3px 8px; border-radius: 999px;
     }
     .card-body { padding: 14px; flex: 1; }
-    .card-title {
-      font-family: Georgia, serif;
-      font-size: 1.02rem;
-      font-weight: 700;
-      margin-bottom: 2px;
-    }
-    .card-footer {
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      margin-top: 8px;
-      font-size: 0.78rem;
-      color: var(--muted);
-    }
+    .card-title { font-family: Georgia, serif; font-size: 1.02rem; font-weight: 700; margin-bottom: 2px; }
+    .card-footer { display: flex; justify-content: space-between; align-items: center; margin-top: 8px; font-size: 0.78rem; color: var(--muted); }
     .stars { color: var(--gold); letter-spacing: 1px; }
 
     /* Cards & Detail View */
     .card {
-      background: var(--surface);
-      border: 1px solid var(--border);
-      border-radius: var(--radius);
-      padding: 20px;
-      box-shadow: var(--shadow);
-      margin-bottom: 16px;
+      background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius);
+      padding: 20px; box-shadow: var(--shadow); margin-bottom: 16px;
     }
-    .detail-tabs {
-      display: flex;
-      gap: 18px;
-      border-bottom: 1px solid var(--border);
-      margin: 18px 0 16px;
-      overflow-x: auto;
-    }
+    .detail-tabs { display: flex; gap: 18px; border-bottom: 1px solid var(--border); margin: 18px 0 16px; overflow-x: auto; }
     .detail-tab {
-      border: none;
-      background: none;
-      padding: 8px 2px 10px;
-      font: inherit;
-      font-size: 0.88rem;
-      font-weight: 600;
-      color: var(--muted);
-      cursor: pointer;
-      border-bottom: 2px solid transparent;
-      white-space: nowrap;
+      border: none; background: none; padding: 8px 2px 10px; font: inherit; font-size: 0.88rem;
+      font-weight: 600; color: var(--muted); cursor: pointer; border-bottom: 2px solid transparent; white-space: nowrap;
     }
-    .detail-tab.active {
-      color: var(--accent);
-      border-bottom-color: var(--accent);
+    .detail-tab.active { color: var(--accent); border-bottom-color: var(--accent); }
+
+    /* Facebook Post Builder */
+    .fb-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+    @media (max-width: 760px) { .fb-grid { grid-template-columns: 1fr; } }
+    .fb-preview-box {
+      background: #faf8f4; border: 1px solid var(--border); border-radius: 12px; padding: 14px;
+      white-space: pre-wrap; font-size: 0.86rem; line-height: 1.55;
+    }
+    .spoiler-toggle-row {
+      display: flex; align-items: center; justify-content: space-between;
+      padding: 10px 12px; border-radius: 10px; background: #fef3f2; border: 1px solid #f4c7c3;
+      color: var(--danger); font-size: 0.84rem; font-weight: 600; cursor: pointer;
     }
 
+    /* Moodboard Grid */
+    .mood-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); gap: 12px; margin-top: 12px; }
+    .mood-item { border: 1px solid var(--border); border-radius: 12px; overflow: hidden; background: #faf8f4; }
+    .mood-item img { width: 100%; height: 140px; object-fit: cover; display: block; }
+    .mood-item-cap { padding: 8px; font-size: 0.78rem; color: var(--muted); display: flex; justify-content: space-between; align-items: center; }
+
     /* Forms */
-    .form-grid {
-      display: grid;
-      grid-template-columns: 1fr 1fr;
-      gap: 12px;
-    }
+    .form-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
     @media (max-width: 600px) { .form-grid { grid-template-columns: 1fr; } }
     .field { display: flex; flex-direction: column; gap: 5px; }
     .field.full { grid-column: 1 / -1; }
-    label {
-      font-size: 0.74rem;
-      font-weight: 700;
-      letter-spacing: 0.04em;
-      text-transform: uppercase;
-      color: var(--muted);
-    }
+    label { font-size: 0.73rem; font-weight: 700; letter-spacing: 0.04em; text-transform: uppercase; color: var(--muted); }
     input, select, textarea {
-      font: inherit;
-      font-size: 0.9rem;
-      padding: 9px 11px;
-      border-radius: 10px;
-      border: 1px solid var(--border);
-      background: #fff;
-      color: var(--text);
+      font: inherit; font-size: 0.9rem; padding: 9px 11px; border-radius: 10px;
+      border: 1px solid var(--border); background: #fff; color: var(--text);
     }
-    textarea { min-height: 82px; resize: vertical; }
+    textarea { min-height: 78px; resize: vertical; }
+
+    .cover-upload-box {
+      display: flex; gap: 12px; align-items: center; padding: 12px;
+      border: 1px solid var(--border); border-radius: 12px; background: #faf8f4;
+    }
+    .cover-thumb {
+      width: 58px; height: 78px; border-radius: 8px; border: 1px solid var(--border);
+      background: #fff; display: grid; place-items: center; font-size: 0.72rem; color: var(--muted);
+      background-size: cover; background-position: center; flex-shrink: 0; text-align: center;
+    }
 
     .file-drop {
-      border: 1.5px dashed var(--border);
-      border-radius: 12px;
-      padding: 12px;
-      background: #faf8f4;
-      display: flex;
-      flex-direction: column;
-      gap: 8px;
+      border: 1.5px dashed var(--border); border-radius: 12px; padding: 12px;
+      background: #faf8f4; display: flex; flex-direction: column; gap: 8px;
     }
     .file-pill {
-      display: inline-flex;
-      align-items: center;
-      gap: 6px;
-      background: var(--accent-soft);
-      color: var(--accent);
-      padding: 6px 10px;
-      border-radius: 8px;
-      font-size: 0.82rem;
-      font-weight: 600;
-      word-break: break-all;
+      display: inline-flex; align-items: center; gap: 6px; background: var(--accent-soft);
+      color: var(--accent); padding: 6px 10px; border-radius: 8px; font-size: 0.82rem; font-weight: 600; word-break: break-all;
     }
 
-    .emoji-picker, .color-picker {
-      display: flex;
-      gap: 6px;
-      flex-wrap: wrap;
-    }
-    .emoji-opt {
-      width: 34px;
-      height: 34px;
-      border-radius: 8px;
-      border: 1px solid var(--border);
-      background: #fff;
-      font-size: 1.1rem;
-      cursor: pointer;
-    }
+    .emoji-picker, .color-picker { display: flex; gap: 6px; flex-wrap: wrap; }
+    .emoji-opt { width: 34px; height: 34px; border-radius: 8px; border: 1px solid var(--border); background: #fff; font-size: 1.1rem; cursor: pointer; }
     .emoji-opt.selected { border-color: var(--accent); background: var(--accent-soft); }
-    .color-opt {
-      width: 28px;
-      height: 28px;
-      border-radius: 50%;
-      border: 2px solid transparent;
-      cursor: pointer;
-    }
+    .color-opt { width: 28px; height: 28px; border-radius: 50%; border: 2px solid transparent; cursor: pointer; }
     .color-opt.selected { border-color: #111; transform: scale(1.1); }
 
     /* Modal */
     .modal-backdrop {
-      position: fixed;
-      inset: 0;
-      background: rgba(20, 26, 23, 0.45);
-      display: none;
-      align-items: center;
-      justify-content: center;
-      padding: 16px;
-      z-index: 60;
+      position: fixed; inset: 0; background: rgba(20, 26, 23, 0.45); display: none;
+      align-items: center; justify-content: center; padding: 16px; z-index: 60;
     }
     .modal-backdrop.open { display: flex; }
     .modal {
-      background: var(--surface);
-      border-radius: 18px;
-      width: 100%;
-      max-width: 560px;
-      max-height: 90vh;
-      overflow-y: auto;
-      padding: 20px;
-      box-shadow: 0 20px 50px rgba(0,0,0,0.2);
+      background: var(--surface); border-radius: 18px; width: 100%; max-width: 600px;
+      max-height: 90vh; overflow-y: auto; padding: 20px; box-shadow: 0 20px 50px rgba(0,0,0,0.2);
     }
-    .modal-header {
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      margin-bottom: 14px;
-    }
+    .modal-header { display: flex; justify-content: space-between; align-items: center; margin-bottom: 14px; }
     .modal-header h3 { font-family: Georgia, serif; font-size: 1.25rem; }
 
-    /* Floating Quick-Add Button */
+    .review-card-box { border-radius: 16px; padding: 24px; color: #fff; text-align: center; margin-bottom: 14px; }
+
     .fab {
-      position: fixed;
-      right: 22px;
-      bottom: 22px;
-      width: 52px;
-      height: 52px;
-      border-radius: 16px;
-      background: var(--accent);
-      color: #fff;
-      border: none;
-      font-size: 1.6rem;
-      box-shadow: 0 8px 24px rgba(36, 80, 62, 0.35);
-      cursor: pointer;
-      z-index: 40;
+      position: fixed; right: 22px; bottom: 22px; width: 52px; height: 52px; border-radius: 16px;
+      background: var(--accent); color: #fff; border: none; font-size: 1.6rem;
+      box-shadow: 0 8px 24px rgba(36, 80, 62, 0.35); cursor: pointer; z-index: 40;
     }
 
     .toast {
-      position: fixed;
-      bottom: 24px;
-      left: 50%;
-      transform: translateX(-50%);
-      background: var(--text);
-      color: #fff;
-      padding: 9px 16px;
-      border-radius: 999px;
-      font-size: 0.84rem;
-      opacity: 0;
-      pointer-events: none;
-      transition: opacity 0.2s;
-      z-index: 80;
+      position: fixed; bottom: 24px; left: 50%; transform: translateX(-50%); background: var(--text);
+      color: #fff; padding: 9px 16px; border-radius: 999px; font-size: 0.84rem;
+      opacity: 0; pointer-events: none; transition: opacity 0.2s; z-index: 80;
     }
     .toast.show { opacity: 1; }
 
-    /* Mobile Responsive */
     @media (max-width: 860px) {
-      .sidebar {
-        position: fixed;
-        left: -290px;
-        transition: left 0.22s;
-      }
+      .sidebar { position: fixed; left: -290px; transition: left 0.22s; }
       .sidebar.open { left: 0; }
       .mobile-menu-btn { display: inline-flex; }
       .topbar { padding: 12px 16px; }
@@ -684,7 +299,7 @@
   <aside class="sidebar" id="sidebar">
     <div class="sidebar-top">
       <div class="brand-row">
-        <div class="brand" onclick="goHome()">
+        <div class="brand" onclick="switchMainTab('library')">
           <div class="brand-icon">C</div>
           <div class="brand-text">
             <strong>ChapterLog</strong>
@@ -695,7 +310,7 @@
       </div>
 
       <div class="profile-box" onclick="openModal('settingsModal')">
-        <div class="profile-avatar" id="profileAvatar">📚</div>
+        <div class="profile-avatar">📚</div>
         <div class="profile-info">
           <strong id="profileName">Reader</strong>
           <span id="profileHandle">@reader • Switch / Edit</span>
@@ -705,18 +320,10 @@
       <button class="btn btn-primary btn-full" onclick="openAddBookModal()">+ Add New Book</button>
 
       <div class="mini-nav">
-        <button class="mini-nav-btn active" id="nav-library" onclick="switchMainTab('library')">
-          <span>📚</span><span>Library</span>
-        </button>
-        <button class="mini-nav-btn" id="nav-stats" onclick="switchMainTab('stats')">
-          <span>📊</span><span id="navStatsCount">0 read</span>
-        </button>
-        <button class="mini-nav-btn" id="nav-quotes" onclick="switchMainTab('quotes')">
-          <span>💬</span><span id="navQuotesCount">0 saved</span>
-        </button>
-        <button class="mini-nav-btn" id="nav-timer" onclick="switchMainTab('timer')">
-          <span>⏱️</span><span id="navTimerMins">0m</span>
-        </button>
+        <button class="mini-nav-btn active" id="nav-library" onclick="switchMainTab('library')"><span>📚</span><span>Library</span></button>
+        <button class="mini-nav-btn" id="nav-stats" onclick="switchMainTab('stats')"><span>📊</span><span id="navStatsCount">0 read</span></button>
+        <button class="mini-nav-btn" id="nav-quotes" onclick="switchMainTab('quotes')"><span>💬</span><span id="navQuotesCount">0 saved</span></button>
+        <button class="mini-nav-btn" id="nav-timer" onclick="switchMainTab('timer')"><span>⏱️</span><span id="navTimerMins">0m</span></button>
       </div>
     </div>
 
@@ -745,16 +352,15 @@
     <header class="topbar">
       <button class="btn mobile-menu-btn" onclick="toggleSidebar()">☰</button>
       <div class="topbar-right">
-        <button class="btn saved-btn" id="saveStatusBtn" onclick="manualSave()">✓ Saved</button>
+        <button class="btn saved-btn" id="saveStatusBtn" onclick="manualSave()" title="Tap to confirm save">✓ Saved</button>
         <button class="btn" onclick="openModal('settingsModal')">⚙ Settings</button>
       </div>
     </header>
 
     <main class="content">
-      <!-- LIBRARY VIEW -->
+      <!-- LIBRARY -->
       <section id="view-library" class="view active">
         <div id="heroContainer"></div>
-
         <div class="shelf-header">
           <div>
             <h2>Your Bookshelf</h2>
@@ -765,17 +371,16 @@
             <button id="listBtn" onclick="setLayout('list')">List</button>
           </div>
         </div>
-
         <div id="bookGrid" class="book-grid"></div>
       </section>
 
-      <!-- BOOK DETAILS VIEW -->
+      <!-- BOOK DETAILS -->
       <section id="view-details" class="view">
         <button class="btn" style="margin-bottom:14px;" onclick="switchMainTab('library')">← Back to Bookshelf</button>
         <div id="bookDetailsContainer"></div>
       </section>
 
-      <!-- STATS VIEW -->
+      <!-- STATS -->
       <section id="view-stats" class="view">
         <div class="card">
           <h2 style="font-family:Georgia, serif; margin-bottom:12px;">Reading Stats</h2>
@@ -783,7 +388,7 @@
         </div>
       </section>
 
-      <!-- QUOTES VIEW -->
+      <!-- QUOTES -->
       <section id="view-quotes" class="view">
         <div class="card">
           <h2 style="font-family:Georgia, serif; margin-bottom:12px;">Saved Quotes</h2>
@@ -791,7 +396,7 @@
         </div>
       </section>
 
-      <!-- TIMER VIEW -->
+      <!-- TIMER -->
       <section id="view-timer" class="view">
         <div class="card" style="text-align:center; padding:32px 20px;">
           <h2 style="font-family:Georgia, serif; margin-bottom:6px;">Reading Timer</h2>
@@ -807,7 +412,6 @@
   </div>
 </div>
 
-<!-- FLOATING ADD BUTTON -->
 <button class="fab" onclick="openAddBookModal()" title="Add New Book">+</button>
 
 <!-- ADD / EDIT BOOK MODAL -->
@@ -815,24 +419,14 @@
   <div class="modal">
     <div class="modal-header">
       <h3 id="bookModalTitle">Add New Book</h3>
-      <button class="btn" onclick="closeModal('bookModal')">✕</button>
+      <button class="btn btn-sm" onclick="closeModal('bookModal')">✕</button>
     </div>
     <form id="bookForm" class="form-grid" onsubmit="handleSaveBook(event)">
       <input type="hidden" id="editBookId" />
-      <div class="field">
-        <label>Book Title *</label>
-        <input id="bTitle" required placeholder="e.g. The Shadow of the Wind" />
-      </div>
-      <div class="field">
-        <label>Author *</label>
-        <input id="bAuthor" required placeholder="e.g. Carlos Ruiz Zafón" />
-      </div>
-      <div class="field">
-        <label>Genre</label>
-        <input id="bGenre" placeholder="e.g. Gothic Mystery" />
-      </div>
-      <div class="field">
-        <label>Status</label>
+      <div class="field"><label>Book Title *</label><input id="bTitle" required placeholder="e.g. The Shadow of the Wind" /></div>
+      <div class="field"><label>Author *</label><input id="bAuthor" required placeholder="e.g. Carlos Ruiz Zafón" /></div>
+      <div class="field"><label>Genre</label><input id="bGenre" placeholder="e.g. Gothic Mystery" /></div>
+      <div class="field"><label>Status</label>
         <select id="bStatus">
           <option value="Reading">Reading</option>
           <option value="Finished">Finished</option>
@@ -840,16 +434,10 @@
           <option value="DNF">DNF</option>
         </select>
       </div>
-      <div class="field full">
-        <label>Tags / Tropes (comma-separated)</label>
-        <input id="bTags" placeholder="e.g. gothic, slow burn, mystery, atmospheric" />
-      </div>
-      <div class="field">
-        <label>Total Chapters</label>
-        <input id="bChapters" type="number" min="1" value="24" />
-      </div>
-      <div class="field">
-        <label>Rating</label>
+      <div class="field full"><label>Tags / Tropes (comma-separated)</label><input id="bTags" placeholder="e.g. gothic, slow burn, mystery, atmospheric" /></div>
+      <div class="field"><label>Chapters</label><input id="bChapters" type="number" min="1" value="24" /></div>
+      <div class="field"><label>Pages</label><input id="bPages" type="number" min="1" placeholder="Opt." /></div>
+      <div class="field"><label>Rating</label>
         <select id="bRating">
           <option value="0">Unrated</option>
           <option value="5">★★★★★ (5)</option>
@@ -859,33 +447,41 @@
           <option value="1">★ (1)</option>
         </select>
       </div>
+      <div class="field"><label>Start Date</label><input id="bStartDate" type="date" /></div>
+      <div class="field"><label>Finish Date</label><input id="bFinishDate" type="date" /></div>
 
-      <!-- PDF / EPUB UPLOADER -->
+      <!-- COVER IMAGE (URL OR DEVICE UPLOAD) -->
+      <div class="field full">
+        <label>Cover Image</label>
+        <div class="cover-upload-box">
+          <div class="cover-thumb" id="coverPreviewThumb">No image</div>
+          <div style="flex:1; display:flex; flex-direction:column; gap:8px;">
+            <input id="bCoverUrl" placeholder="Paste image URL (https://...)" oninput="updateCoverPreview(this.value)" />
+            <div style="display:flex; gap:8px; align-items:center; flex-wrap:wrap;">
+              <label class="btn btn-sm" style="text-transform:none; letter-spacing:0; cursor:pointer; background:var(--accent-soft); color:var(--accent); border-color:#bfd9cc;">
+                Upload from device
+                <input type="file" accept="image/*" style="display:none;" onchange="handleCoverImageUpload(this)" />
+              </label>
+              <button type="button" class="btn btn-sm" onclick="clearCoverImage()">Clear</button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- PDF / EPUB UPLOADER (INDEXEDDB) -->
       <div class="field full">
         <label>Book File (PDF / EPUB / TXT)</label>
         <div class="file-drop">
           <input id="bFile" type="file" onchange="previewBookFile(this)" />
-          <div id="bFilePreview" class="muted">Optional: Tap Choose File to upload a PDF or EPUB from your device.</div>
+          <div id="bFilePreview" class="muted">Optional: Tap Choose File to upload a PDF or EPUB from your iPhone or computer.</div>
         </div>
       </div>
 
-      <div class="field">
-        <label>Book Facebook Link</label>
-        <input id="bFacebook" placeholder="https://www.facebook.com/..." />
-      </div>
-      <div class="field">
-        <label>Pinterest Board URL</label>
-        <input id="bPinterest" placeholder="https://www.pinterest.com/..." />
-      </div>
+      <div class="field"><label>Book Facebook Link</label><input id="bFacebook" placeholder="https://www.facebook.com/..." /></div>
+      <div class="field"><label>Pinterest Board URL</label><input id="bPinterest" placeholder="https://www.pinterest.com/..." /></div>
 
-      <div class="field">
-        <label>Fallback Emoji</label>
-        <div class="emoji-picker" id="emojiPicker"></div>
-      </div>
-      <div class="field">
-        <label>Cover Color</label>
-        <div class="color-picker" id="colorPicker"></div>
-      </div>
+      <div class="field"><label>Fallback Emoji</label><div class="emoji-picker" id="emojiPicker"></div></div>
+      <div class="field"><label>Cover Color</label><div class="color-picker" id="colorPicker"></div></div>
 
       <div class="field full" style="flex-direction:row; justify-content:flex-end; gap:8px; margin-top:8px;">
         <button type="button" class="btn" onclick="closeModal('bookModal')">Cancel</button>
@@ -895,22 +491,30 @@
   </div>
 </div>
 
+<!-- REVIEW CARD MODAL -->
+<div class="modal-backdrop" id="reviewCardModal">
+  <div class="modal">
+    <div class="modal-header">
+      <h3>Review Card</h3>
+      <button class="btn btn-sm" onclick="closeModal('reviewCardModal')">✕</button>
+    </div>
+    <div id="reviewCardContent"></div>
+    <div style="display:flex; justify-content:flex-end; gap:8px;">
+      <button class="btn btn-primary" onclick="copyReviewCardText()">Copy Review Text</button>
+    </div>
+  </div>
+</div>
+
 <!-- SETTINGS MODAL -->
 <div class="modal-backdrop" id="settingsModal">
   <div class="modal">
     <div class="modal-header">
       <h3>Settings & Profile</h3>
-      <button class="btn" onclick="closeModal('settingsModal')">✕</button>
+      <button class="btn btn-sm" onclick="closeModal('settingsModal')">✕</button>
     </div>
     <div class="form-grid">
-      <div class="field">
-        <label>Display Name</label>
-        <input id="setProfileName" />
-      </div>
-      <div class="field">
-        <label>Handle</label>
-        <input id="setProfileHandle" />
-      </div>
+      <div class="field"><label>Display Name</label><input id="setProfileName" /></div>
+      <div class="field"><label>Handle</label><input id="setProfileHandle" /></div>
       <div class="field full" style="flex-direction:row; gap:8px; flex-wrap:wrap; margin-top:6px;">
         <button class="btn btn-primary" onclick="saveProfileSettings()">Save Profile</button>
         <button class="btn" onclick="exportBackup()">Export JSON Backup</button>
@@ -922,18 +526,18 @@
 <div id="toast" class="toast">Saved</div>
 
 <script>
-  const STORAGE_KEY = "chapterlog_classic_v3";
-  const DB_NAME = "chapterlog_files_db_v3";
+  const STORAGE_KEY = "chapterlog_preferred_v5";
+  const DB_NAME = "chapterlog_files_db_v5";
   const STORE_NAME = "book_files";
   const EMOJIS = ["📖", "🕯️", "🌿", "🌙", "🔑", "☕", "🗡️", "🌊", "🚀", "🏛️", "🎭", "✨"];
   const COLORS = ["#24503e", "#b54d1b", "#2f4362", "#59344f", "#7a4e21", "#3b4742"];
 
   const DEFAULT_STATE = {
-    profile: { name: "Reader", handle: "@reader", avatar: "📚" },
+    profile: { name: "Reader", handle: "@reader" },
     streak: 1,
     timerMinutes: 25,
     layout: "grid",
-    selectedBookId: null,
+    selectedBookId: "b1",
     activeDetailTab: "chapters",
     lastSaved: new Date().toLocaleTimeString([], { hour: "2-digit", minute: "2-digit" }),
     books: [
@@ -941,17 +545,23 @@
         id: "b1",
         title: "The Midnight Library",
         author: "Matt Haig",
-        genre: "Contemporary Fiction",
+        genre: "Contemporary • Speculative",
         status: "Reading",
-        tags: ["cozy", "slow burn"],
+        tags: ["cozy", "slow burn", "philosophical"],
         totalChapters: 24,
+        pages: 304,
         rating: 0,
+        startDate: new Date().toISOString().slice(0, 10),
+        finishDate: "",
         emoji: "🌙",
         color: "#59344f",
+        coverUrl: "",
         facebook: "",
         pinterest: "",
         fileName: "",
         fileSize: 0,
+        moodboard: [],
+        fbPost: { hook: "", snapshot: "", worked: "", flat: "", rec: "", includeSpoiler: true, spoiler: "" },
         chapters: []
       },
       {
@@ -962,21 +572,21 @@
         status: "Finished",
         tags: ["gothic", "mystery", "atmospheric"],
         totalChapters: 36,
+        pages: 487,
         rating: 5,
+        startDate: "",
+        finishDate: "",
         emoji: "🕯️",
         color: "#24503e",
+        coverUrl: "",
         facebook: "",
         pinterest: "",
         fileName: "",
         fileSize: 0,
+        moodboard: [],
+        fbPost: { hook: "", snapshot: "", worked: "", flat: "", rec: "", includeSpoiler: false, spoiler: "" },
         chapters: [
-          {
-            id: "c1",
-            num: 1,
-            title: "The Cemetery of Forgotten Books",
-            notes: "Daniel's father takes him to the hidden labyrinth of books.",
-            quote: "Every book, every volume you see here, has a soul."
-          }
+          { id: "c1", num: 1, title: "The Cemetery of Forgotten Books", notes: "Daniel's father takes him to the hidden labyrinth of books.", quote: "Every book, every volume you see here, has a soul." }
         ]
       },
       {
@@ -987,13 +597,19 @@
         status: "Finished",
         tags: ["atmospheric", "mystery"],
         totalChapters: 12,
+        pages: 272,
         rating: 4,
+        startDate: "",
+        finishDate: "",
         emoji: "🏛️",
         color: "#2f4362",
+        coverUrl: "",
         facebook: "",
         pinterest: "",
         fileName: "",
         fileSize: 0,
+        moodboard: [],
+        fbPost: { hook: "", snapshot: "", worked: "", flat: "", rec: "", includeSpoiler: false, spoiler: "" },
         chapters: [
           { id: "c2", num: 1, title: "The House", notes: "Endless halls filled with statues and tides.", quote: "The Beauty of the House is immeasurable; its Kindness infinite." }
         ]
@@ -1006,23 +622,21 @@
   let tagFilter = "";
   let pickedEmoji = "📖";
   let pickedColor = "#24503e";
+  let uploadedCoverDataUrl = "";
   let timerSeconds = 0;
   let timerInterval = null;
 
-  // --- IndexedDB for real PDF / EPUB files ---
+  // --- IndexedDB for PDF / EPUB ---
   function openFilesDB() {
     return new Promise((resolve, reject) => {
       const req = indexedDB.open(DB_NAME, 1);
       req.onupgradeneeded = () => {
-        if (!req.result.objectStoreNames.contains(STORE_NAME)) {
-          req.result.createObjectStore(STORE_NAME);
-        }
+        if (!req.result.objectStoreNames.contains(STORE_NAME)) req.result.createObjectStore(STORE_NAME);
       };
       req.onsuccess = () => resolve(req.result);
       req.onerror = () => reject(req.error);
     });
   }
-
   async function saveFileToDB(bookId, file) {
     const db = await openFilesDB();
     return new Promise((resolve, reject) => {
@@ -1037,7 +651,6 @@
       tx.onerror = () => reject(tx.error);
     });
   }
-
   async function getFileFromDB(bookId) {
     const db = await openFilesDB();
     return new Promise((resolve, reject) => {
@@ -1047,7 +660,6 @@
       req.onerror = () => reject(req.error);
     });
   }
-
   async function deleteFileFromDB(bookId) {
     try {
       const db = await openFilesDB();
@@ -1059,7 +671,6 @@
       });
     } catch (e) {}
   }
-
   function guessMime(name) {
     const l = (name || "").toLowerCase();
     if (l.endsWith(".pdf")) return "application/pdf";
@@ -1067,7 +678,6 @@
     if (l.endsWith(".txt")) return "text/plain";
     return "application/octet-stream";
   }
-
   function formatSize(bytes) {
     if (!bytes) return "";
     if (bytes < 1024) return bytes + " B";
@@ -1088,32 +698,25 @@
     const foot = document.getElementById("footerSaved");
     btn.classList.add("saving");
     btn.textContent = "Saving…";
+    foot.textContent = "Saving…";
     state.lastSaved = new Date().toLocaleTimeString([], { hour: "2-digit", minute: "2-digit" });
     try { localStorage.setItem(STORAGE_KEY, JSON.stringify(state)); } catch (e) {}
     setTimeout(() => {
       btn.classList.remove("saving");
       btn.textContent = `✓ Saved ${state.lastSaved}`;
-      foot.textContent = `✓ Saved ${state.lastSaved}`;
-      showToast(`${msg} (${state.lastSaved})`);
+      foot.textContent = `✓ Saved locally`;
+      if (msg) showToast(`${msg} (${state.lastSaved})`);
     }, 180);
   }
 
   function manualSave() { persist("All changes saved"); }
-
   function showToast(text) {
     const t = document.getElementById("toast");
     t.textContent = text;
     t.classList.add("show");
     setTimeout(() => t.classList.remove("show"), 1900);
   }
-
-  function toggleSidebar() {
-    document.getElementById("sidebar").classList.toggle("open");
-  }
-
-  function goHome() {
-    switchMainTab("library");
-  }
+  function toggleSidebar() { document.getElementById("sidebar").classList.toggle("open"); }
 
   function switchMainTab(tab) {
     ["library", "details", "stats", "quotes", "timer"].forEach(v => {
@@ -1133,12 +736,7 @@
     btn.classList.add("active");
     renderAll();
   }
-
-  function toggleTagFilter(tag) {
-    tagFilter = tagFilter === tag ? "" : tag;
-    renderAll();
-  }
-
+  function toggleTagFilter(tag) { tagFilter = tagFilter === tag ? "" : tag; renderAll(); }
   function setLayout(mode) {
     state.layout = mode;
     document.getElementById("gridBtn").classList.toggle("active", mode === "grid");
@@ -1151,12 +749,13 @@
     return state.books.filter(b => {
       if (statusFilter !== "All" && b.status !== statusFilter) return false;
       if (tagFilter && !(b.tags || []).includes(tagFilter)) return false;
-      if (q) {
-        const hay = `${b.title} ${b.author} ${(b.tags || []).join(" ")}`.toLowerCase();
-        if (!hay.includes(q)) return false;
-      }
+      if (q && !`${b.title} ${b.author} ${(b.tags || []).join(" ")}`.toLowerCase().includes(q)) return false;
       return true;
     });
+  }
+
+  function coverStyle(b) {
+    return b.coverUrl ? `background-image:url('${escapeHtml(b.coverUrl)}'); background-color:${b.color};` : `background:${b.color};`;
   }
 
   function renderAll() {
@@ -1170,27 +769,15 @@
     const totalCh = state.books.reduce((s, b) => s + b.chapters.length, 0);
     document.getElementById("footerStats").textContent = `${state.books.length} books • ${totalCh} ch`;
 
-    renderTags();
-    renderSidebarList();
-    renderHero();
-    renderBookshelf();
-    if (document.getElementById("view-details").classList.contains("active")) renderDetails();
-    if (document.getElementById("view-stats").classList.contains("active")) renderStats();
-    if (document.getElementById("view-quotes").classList.contains("active")) renderQuotes();
-  }
-
-  function renderTags() {
     const allTags = [...new Set(state.books.flatMap(b => b.tags || []))].slice(0, 8);
     document.getElementById("tagPills").innerHTML = allTags.map(t =>
       `<button class="pill ${tagFilter === t ? "active" : ""}" onclick="toggleTagFilter('${escapeHtml(t)}')">#${escapeHtml(t)}</button>`
     ).join("");
-  }
 
-  function renderSidebarList() {
     const list = getFilteredBooks();
     document.getElementById("sidebarList").innerHTML = list.map(b => `
       <div class="sidebar-book ${state.selectedBookId === b.id ? "active" : ""}" onclick="openBook('${b.id}')">
-        <div class="mini-cover" style="background:${b.color}">${b.emoji}</div>
+        <div class="mini-cover" style="${coverStyle(b)}">${b.coverUrl ? "" : b.emoji}</div>
         <div class="sidebar-book-meta">
           <strong>${escapeHtml(b.title)}</strong>
           <span>${escapeHtml(b.author)}</span>
@@ -1198,6 +785,12 @@
         </div>
       </div>
     `).join("") || `<p class="muted" style="padding:10px;">No matching books.</p>`;
+
+    renderHero();
+    renderBookshelf();
+    if (document.getElementById("view-details").classList.contains("active")) renderDetails();
+    if (document.getElementById("view-stats").classList.contains("active")) renderStats();
+    if (document.getElementById("view-quotes").classList.contains("active")) renderQuotes();
   }
 
   function renderHero() {
@@ -1207,7 +800,7 @@
     const pct = Math.min(100, Math.round((current.chapters.length / current.totalChapters) * 100));
     el.innerHTML = `
       <div class="hero-card">
-        <div class="hero-cover" style="background:${current.color}">${current.emoji}</div>
+        <div class="hero-cover" style="${coverStyle(current)}">${current.coverUrl ? "" : current.emoji}</div>
         <div class="hero-body">
           <div class="badge-row">
             <span class="status-tag">Currently Reading</span>
@@ -1215,14 +808,11 @@
           </div>
           <h1 class="hero-title">${escapeHtml(current.title)}</h1>
           <p class="muted">by ${escapeHtml(current.author)}</p>
-          <div class="progress-row">
-            <span>${current.chapters.length} / ${current.totalChapters} chapters logged</span>
-            <span>${pct}%</span>
-          </div>
+          <div class="progress-row"><span>${current.chapters.length} / ${current.totalChapters} chapters logged</span><span>${pct}%</span></div>
           <div class="progress-bar-bg"><div class="progress-bar-fill" style="width:${pct}%"></div></div>
           <div style="display:flex; gap:8px; flex-wrap:wrap;">
             <button class="btn btn-primary" onclick="openBook('${current.id}', 'chapters')">+ Log Chapter</button>
-            <button class="btn" onclick="openBook('${current.id}', 'file')">Open Journal / File</button>
+            <button class="btn" onclick="openBook('${current.id}', 'file')">Open Journal</button>
           </div>
         </div>
       </div>
@@ -1236,9 +826,9 @@
     grid.className = `book-grid ${state.layout === "list" ? "list-mode" : ""}`;
     grid.innerHTML = list.map(b => `
       <div class="book-card" onclick="openBook('${b.id}')">
-        <div class="card-cover" style="background:${b.color}">
+        <div class="card-cover" style="${coverStyle(b)}">
           <span class="cover-pill">${escapeHtml(b.status)}</span>
-          ${b.emoji}
+          ${b.coverUrl ? "" : b.emoji}
         </div>
         <div class="card-body">
           <div class="card-title">${escapeHtml(b.title)}</div>
@@ -1257,16 +847,62 @@
     state.activeDetailTab = tab;
     switchMainTab("details");
   }
+  function setDetailTab(tab) { state.activeDetailTab = tab; renderDetails(); }
 
-  function setDetailTab(tab) {
-    state.activeDetailTab = tab;
-    renderDetails();
+  function buildFacebookPostText(book) {
+    const fb = book.fbPost || {};
+    const ratingStr = book.rating ? "★".repeat(book.rating) + ` (${book.rating}/5)` : "Still reading...";
+    const tropes = (book.tags || []).map(t => "#" + t.replace(/\s+/g, "")).join(" ") || "#reading";
+    return `📖 Book Title: ${book.title}
+✍️ Author: ${book.author}
+📌 Status: ${book.status}
+⭐ Rating: ${ratingStr}
+🏷️ Tropes: ${tropes}
+
+🪝 The Hook:
+${fb.hook || "[What grabbed you immediately?]"}
+
+✨ Spoiler-Free Snapshot:
+${fb.snapshot || "[2–3 sentences, no spoilers.]"}
+
+🔍 My Honest Take:
+• What worked: ${fb.worked || "[Pacing, prose, characters]"}
+• What fell flat: ${fb.flat || "[None so far!]"}
+
+🎯 Read this if you like:
+${fb.rec || "[Compare to 1–2 books or shows]"}
+
+👇 Have you read this one? Drop your thoughts below!`;
+  }
+
+  function buildSpoilerCommentText(book) {
+    const fb = book.fbPost || {};
+    return `🚨 SPOILER COMMENT for ${book.title} 🚨\n\n${fb.spoiler || "[Drop your spoiler thoughts, favorite twist, or ending reaction here...]"}`;
+  }
+
+  function updateFbField(bookId, field, value) {
+    const book = state.books.find(b => b.id === bookId);
+    if (!book) return;
+    if (!book.fbPost) book.fbPost = {};
+    book.fbPost[field] = value;
+    persist("");
+    const preview = document.getElementById("fbMainPreview");
+    if (preview) preview.textContent = buildFacebookPostText(book);
+    const spPreview = document.getElementById("fbSpoilerPreview");
+    if (spPreview) spPreview.textContent = buildSpoilerCommentText(book);
+    if (field === "includeSpoiler") renderDetails();
+  }
+
+  function copyText(text, label = "Copied") {
+    navigator.clipboard.writeText(text).then(() => showToast(label)).catch(() => showToast("Copy failed"));
   }
 
   function renderDetails() {
     const book = state.books.find(b => b.id === state.selectedBookId);
     const wrap = document.getElementById("bookDetailsContainer");
     if (!book) { wrap.innerHTML = `<p class="muted">Select a book.</p>`; return; }
+    if (!book.moodboard) book.moodboard = [];
+    if (!book.fbPost) book.fbPost = { hook: "", snapshot: "", worked: "", flat: "", rec: "", includeSpoiler: true, spoiler: "" };
 
     let tabBody = "";
     if (state.activeDetailTab === "chapters") {
@@ -1284,16 +920,37 @@
           <div style="border-top:1px solid var(--border); padding:12px 0;">
             <div style="display:flex; justify-content:space-between; gap:8px;">
               <strong>Ch ${c.num}: ${escapeHtml(c.title)}</strong>
-              <button class="btn btn-danger" style="padding:3px 8px; font-size:0.74rem;" onclick="deleteChapter('${book.id}', '${c.id}')">Delete</button>
+              <button class="btn btn-danger btn-sm" onclick="deleteChapter('${book.id}', '${c.id}')">Delete</button>
             </div>
             ${c.notes ? `<p class="muted" style="margin-top:4px;">${escapeHtml(c.notes)}</p>` : ""}
             ${c.quote ? `<blockquote style="margin-top:6px; padding-left:10px; border-left:3px solid var(--accent); font-style:italic; font-size:0.86rem;">“${escapeHtml(c.quote)}”</blockquote>` : ""}
           </div>
         `).join("") || `<p class="muted">No chapters logged yet.</p>`}
       `;
+    } else if (state.activeDetailTab === "moodboard") {
+      tabBody = `
+        <form onsubmit="handleAddMood(event)" class="form-grid" style="margin-bottom:14px;">
+          <div class="field"><label>Image URL</label><input id="moodUrl" required placeholder="https://..." /></div>
+          <div class="field"><label>Caption</label><input id="moodCap" placeholder="Aesthetic vibe..." /></div>
+          <div class="field full" style="flex-direction:row; justify-content:flex-end;">
+            <button type="submit" class="btn btn-primary">+ Add to Moodboard</button>
+          </div>
+        </form>
+        <div class="mood-grid">
+          ${book.moodboard.map(m => `
+            <div class="mood-item">
+              <img src="${escapeHtml(m.url)}" alt="" />
+              <div class="mood-item-cap">
+                <span>${escapeHtml(m.cap || "")}</span>
+                <button class="btn btn-sm" onclick="deleteMood('${book.id}', '${m.id}')">✕</button>
+              </div>
+            </div>
+          `).join("") || `<p class="muted">No moodboard images yet.</p>`}
+        </div>
+      `;
     } else if (state.activeDetailTab === "file") {
       tabBody = `
-        <div class="file-drop">
+        <div class="file-drop" style="margin-bottom:14px;">
           <strong>Book File (PDF / EPUB / TXT)</strong>
           ${book.fileName ? `
             <div class="file-pill">📎 ${escapeHtml(book.fileName)} ${book.fileSize ? `(${formatSize(book.fileSize)})` : ""}</div>
@@ -1308,13 +965,56 @@
             <input type="file" onchange="attachFileToBook('${book.id}', this)" />
           </div>
         </div>
-      `;
-    } else {
-      tabBody = `
-        <p class="muted" style="margin-bottom:10px;">Connected links for this book:</p>
         <div style="display:flex; gap:10px; flex-wrap:wrap;">
           ${book.facebook ? `<a class="btn" href="${escapeHtml(book.facebook)}" target="_blank">Open Facebook Link</a>` : `<span class="muted">No Facebook link set.</span>`}
           ${book.pinterest ? `<a class="btn" href="${escapeHtml(book.pinterest)}" target="_blank">Open Pinterest Board</a>` : `<span class="muted">No Pinterest URL set.</span>`}
+        </div>
+      `;
+    } else if (state.activeDetailTab === "facebook") {
+      const fb = book.fbPost;
+      tabBody = `
+        <div class="fb-grid">
+          <div class="card" style="margin:0;">
+            <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:12px;">
+              <h3 style="font-family:Georgia, serif;">Customize Post</h3>
+              <button class="btn btn-sm" onclick="openReviewCard('${book.id}')">🎨 Review Card</button>
+            </div>
+            <div style="display:flex; flex-direction:column; gap:10px;">
+              <input placeholder="The Hook" value="${escapeHtml(fb.hook || "")}" oninput="updateFbField('${book.id}', 'hook', this.value)" />
+              <textarea placeholder="Spoiler-Free Snapshot" oninput="updateFbField('${book.id}', 'snapshot', this.value)">${escapeHtml(fb.snapshot || "")}</textarea>
+              <input placeholder="What worked best" value="${escapeHtml(fb.worked || "")}" oninput="updateFbField('${book.id}', 'worked', this.value)" />
+              <input placeholder="What fell flat" value="${escapeHtml(fb.flat || "")}" oninput="updateFbField('${book.id}', 'flat', this.value)" />
+              <input placeholder="Read this if you like..." value="${escapeHtml(fb.rec || "")}" oninput="updateFbField('${book.id}', 'rec', this.value)" />
+              <label class="spoiler-toggle-row">
+                <span>Include Spoiler Comment</span>
+                <input type="checkbox" ${fb.includeSpoiler ? "checked" : ""} onchange="updateFbField('${book.id}', 'includeSpoiler', this.checked)" />
+              </label>
+              ${fb.includeSpoiler ? `<textarea placeholder="Write your spoiler comment..." oninput="updateFbField('${book.id}', 'spoiler', this.value)">${escapeHtml(fb.spoiler || "")}</textarea>` : ""}
+            </div>
+          </div>
+
+          <div style="display:flex; flex-direction:column; gap:14px;">
+            <div class="card" style="margin:0;">
+              <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:10px;">
+                <label style="margin:0;">MAIN POST</label>
+                <div style="display:flex; gap:6px;">
+                  <a class="btn btn-sm" href="${escapeHtml(book.facebook || 'https://www.facebook.com/')}" target="_blank">Open FB</a>
+                  <button class="btn btn-primary btn-sm" onclick="copyText(document.getElementById('fbMainPreview').textContent, 'Main post copied!')">Copy</button>
+                </div>
+              </div>
+              <div id="fbMainPreview" class="fb-preview-box">${escapeHtml(buildFacebookPostText(book))}</div>
+            </div>
+
+            ${fb.includeSpoiler ? `
+              <div class="card" style="margin:0;">
+                <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:10px;">
+                  <label style="margin:0; color:var(--danger);">SPOILER COMMENT</label>
+                  <button class="btn btn-danger btn-sm" onclick="copyText(document.getElementById('fbSpoilerPreview').textContent, 'Spoiler comment copied!')">Copy</button>
+                </div>
+                <div id="fbSpoilerPreview" class="fb-preview-box">${escapeHtml(buildSpoilerCommentText(book))}</div>
+              </div>
+            ` : ""}
+          </div>
         </div>
       `;
     }
@@ -1322,31 +1022,61 @@
     wrap.innerHTML = `
       <div class="card">
         <div style="display:flex; gap:18px; flex-wrap:wrap; align-items:flex-start;">
-          <div class="hero-cover" style="background:${book.color}">${book.emoji}</div>
+          <div class="hero-cover" style="${coverStyle(book)}">${book.coverUrl ? "" : book.emoji}</div>
           <div style="flex:1; min-width:220px;">
             <div class="badge-row">
               <span class="status-tag">${escapeHtml(book.status)}</span>
               <span class="muted">${escapeHtml(book.genre || "")}</span>
+              ${(book.tags || []).map(t => `<span class="pill">#${escapeHtml(t)}</span>`).join("")}
             </div>
             <h1 class="hero-title">${escapeHtml(book.title)}</h1>
             <p class="muted">by ${escapeHtml(book.author)}</p>
-            <p style="margin-top:6px;" class="stars">${book.rating ? "★".repeat(book.rating) : "Unrated"}</p>
-            <div style="display:flex; gap:8px; flex-wrap:wrap; margin-top:12px;">
-              <button class="btn" onclick="openEditBookModal('${book.id}')">Edit Book</button>
-              <button class="btn btn-danger" onclick="deleteBook('${book.id}')">Delete</button>
-            </div>
+            <p class="muted" style="margin-top:6px;">
+              <span class="stars">${book.rating ? "★".repeat(book.rating) : "Unrated"}</span>
+              &nbsp;•&nbsp; ${book.chapters.length} / ${book.totalChapters} ch
+              ${book.pages ? `&nbsp;•&nbsp; ${book.pages} pages` : ""}
+              ${book.startDate ? `&nbsp;•&nbsp; Started ${escapeHtml(book.startDate)}` : ""}
+              ${book.finishDate ? `&nbsp;•&nbsp; Finished ${escapeHtml(book.finishDate)}` : ""}
+            </p>
+          </div>
+          <div style="display:flex; flex-direction:column; gap:6px;">
+            <button class="btn btn-sm" onclick="openReviewCard('${book.id}')">Review Card</button>
+            <button class="btn btn-sm" onclick="openEditBookModal('${book.id}')">Edit Book</button>
+            <button class="btn btn-danger btn-sm" onclick="deleteBook('${book.id}')">Delete</button>
           </div>
         </div>
 
         <div class="detail-tabs">
           <button class="detail-tab ${state.activeDetailTab === "chapters" ? "active" : ""}" onclick="setDetailTab('chapters')">Chapters (${book.chapters.length})</button>
-          <button class="detail-tab ${state.activeDetailTab === "file" ? "active" : ""}" onclick="setDetailTab('file')">Book File ${book.fileName ? "(1)" : "(0)"}</button>
-          <button class="detail-tab ${state.activeDetailTab === "social" ? "active" : ""}" onclick="setDetailTab('social')">Social / Moodboard</button>
+          <button class="detail-tab ${state.activeDetailTab === "moodboard" ? "active" : ""}" onclick="setDetailTab('moodboard')">Moodboard (${book.moodboard.length})</button>
+          <button class="detail-tab ${state.activeDetailTab === "file" ? "active" : ""}" onclick="setDetailTab('file')">Book File & Links</button>
+          <button class="detail-tab ${state.activeDetailTab === "facebook" ? "active" : ""}" onclick="setDetailTab('facebook')">Facebook Post</button>
         </div>
 
         ${tabBody}
       </div>
     `;
+  }
+
+  function openReviewCard(bookId) {
+    const b = state.books.find(x => x.id === bookId);
+    if (!b) return;
+    document.getElementById("reviewCardContent").innerHTML = `
+      <div class="review-card-box" style="background:${b.color};">
+        <div style="font-size:2.4rem; margin-bottom:8px;">${b.emoji}</div>
+        <h2 style="font-family:Georgia, serif; margin-bottom:4px;">${escapeHtml(b.title)}</h2>
+        <p style="opacity:0.85; font-size:0.9rem;">by ${escapeHtml(b.author)}</p>
+        <div style="margin:12px 0; font-size:1.2rem; color:#ffd166;">${b.rating ? "★".repeat(b.rating) : "Currently Reading"}</div>
+        <p style="font-size:0.85rem; opacity:0.9;">${escapeHtml((b.fbPost && b.fbPost.hook) || b.genre || "")}</p>
+      </div>
+    `;
+    openModal("reviewCardModal");
+  }
+
+  function copyReviewCardText() {
+    const b = state.books.find(x => x.id === state.selectedBookId);
+    if (!b) return;
+    copyText(buildFacebookPostText(b), "Review copied!");
   }
 
   function renderStats() {
@@ -1368,22 +1098,47 @@
         <p style="font-family:Georgia, serif; font-size:1rem;">“${escapeHtml(q.quote)}”</p>
         <p class="muted">— ${escapeHtml(q.book)}, Ch ${q.ch}</p>
       </div>
-    `).join("") || `<p class="muted">No quotes saved yet. Add a quote when logging a chapter.</p>`;
+    `).join("") || `<p class="muted">No quotes saved yet.</p>`;
   }
 
-  // --- Modals & Book CRUD ---
+  // --- Cover Image Helpers ---
+  function updateCoverPreview(url) {
+    const thumb = document.getElementById("coverPreviewThumb");
+    if (url) {
+      thumb.style.backgroundImage = `url('${url}')`;
+      thumb.textContent = "";
+    } else {
+      thumb.style.backgroundImage = "";
+      thumb.textContent = "No image";
+    }
+  }
+  function handleCoverImageUpload(input) {
+    const file = input.files && input.files[0];
+    if (!file) return;
+    const reader = new FileReader();
+    reader.onload = () => {
+      uploadedCoverDataUrl = reader.result;
+      document.getElementById("bCoverUrl").value = "";
+      updateCoverPreview(uploadedCoverDataUrl);
+      showToast("Cover image ready");
+    };
+    reader.readAsDataURL(file);
+  }
+  function clearCoverImage() {
+    uploadedCoverDataUrl = "";
+    document.getElementById("bCoverUrl").value = "";
+    updateCoverPreview("");
+  }
+
+  // --- Modals & CRUD ---
   function initPickers() {
     document.getElementById("emojiPicker").innerHTML = EMOJIS.map(e =>
-      `<button type="button" class="emoji-opt ${e === pickedEmoji ? "selected" : ""}" onclick="selectEmoji('${e}')">${e}</button>`
+      `<button type="button" class="emoji-opt ${e === pickedEmoji ? "selected" : ""}" onclick="pickedEmoji='${e}';initPickers()">${e}</button>`
     ).join("");
     document.getElementById("colorPicker").innerHTML = COLORS.map(c =>
-      `<button type="button" class="color-opt ${c === pickedColor ? "selected" : ""}" style="background:${c}" onclick="selectColor('${c}')"></button>`
+      `<button type="button" class="color-opt ${c === pickedColor ? "selected" : ""}" style="background:${c}" onclick="pickedColor='${c}';initPickers()"></button>`
     ).join("");
   }
-
-  function selectEmoji(e) { pickedEmoji = e; initPickers(); }
-  function selectColor(c) { pickedColor = c; initPickers(); }
-
   function openModal(id) {
     if (id === "settingsModal") {
       document.getElementById("setProfileName").value = state.profile.name;
@@ -1397,10 +1152,12 @@
     document.getElementById("bookModalTitle").textContent = "Add New Book";
     document.getElementById("bookForm").reset();
     document.getElementById("editBookId").value = "";
+    document.getElementById("bStartDate").value = new Date().toISOString().slice(0, 10);
     document.getElementById("bFilePreview").className = "muted";
-    document.getElementById("bFilePreview").textContent = "Optional: Tap Choose File to upload a PDF or EPUB from your device.";
-    pickedEmoji = "📖";
-    pickedColor = "#24503e";
+    document.getElementById("bFilePreview").textContent = "Optional: Tap Choose File to upload a PDF or EPUB from your iPhone or computer.";
+    uploadedCoverDataUrl = "";
+    updateCoverPreview("");
+    pickedEmoji = "📖"; pickedColor = "#24503e";
     initPickers();
     openModal("bookModal");
   }
@@ -1416,12 +1173,23 @@
     document.getElementById("bStatus").value = b.status;
     document.getElementById("bTags").value = (b.tags || []).join(", ");
     document.getElementById("bChapters").value = b.totalChapters;
+    document.getElementById("bPages").value = b.pages || "";
     document.getElementById("bRating").value = b.rating || 0;
+    document.getElementById("bStartDate").value = b.startDate || "";
+    document.getElementById("bFinishDate").value = b.finishDate || "";
+    if (b.coverUrl && b.coverUrl.startsWith("data:")) {
+      uploadedCoverDataUrl = b.coverUrl;
+      document.getElementById("bCoverUrl").value = "";
+    } else {
+      uploadedCoverDataUrl = "";
+      document.getElementById("bCoverUrl").value = b.coverUrl || "";
+    }
+    updateCoverPreview(b.coverUrl || "");
     document.getElementById("bFacebook").value = b.facebook || "";
     document.getElementById("bPinterest").value = b.pinterest || "";
-    document.getElementById("bFilePreview").textContent = b.fileName ? `Current file: ${b.fileName}` : "No file attached yet.";
-    pickedEmoji = b.emoji || "📖";
-    pickedColor = b.color || "#24503e";
+    document.getElementById("bFilePreview").className = b.fileName ? "file-pill" : "muted";
+    document.getElementById("bFilePreview").textContent = b.fileName ? `📎 ${b.fileName} (${formatSize(b.fileSize)})` : "No file attached yet.";
+    pickedEmoji = b.emoji || "📖"; pickedColor = b.color || "#24503e";
     initPickers();
     openModal("bookModal");
   }
@@ -1429,11 +1197,7 @@
   function previewBookFile(input) {
     const f = input.files && input.files[0];
     const p = document.getElementById("bFilePreview");
-    if (!f) {
-      p.className = "muted";
-      p.textContent = "Optional: Tap Choose File to upload a PDF or EPUB from your device.";
-      return;
-    }
+    if (!f) { p.className = "muted"; p.textContent = "Optional: Tap Choose File to upload a PDF or EPUB from your iPhone or computer."; return; }
     p.className = "file-pill";
     p.textContent = `📎 ${f.name} (${formatSize(f.size)})`;
   }
@@ -1444,12 +1208,11 @@
     const fileInput = document.getElementById("bFile");
     const file = fileInput.files && fileInput.files[0] ? fileInput.files[0] : null;
     const id = editId || ("b_" + Date.now());
-
     if (file) {
       try { await saveFileToDB(id, file); } catch (err) { showToast("Book saved, but file storage failed"); }
     }
-
     const tags = document.getElementById("bTags").value.split(",").map(s => s.trim()).filter(Boolean);
+    const finalCover = document.getElementById("bCoverUrl").value.trim() || uploadedCoverDataUrl || "";
     const data = {
       title: document.getElementById("bTitle").value.trim(),
       author: document.getElementById("bAuthor").value.trim(),
@@ -1457,33 +1220,34 @@
       status: document.getElementById("bStatus").value,
       tags,
       totalChapters: Math.max(1, parseInt(document.getElementById("bChapters").value || "24", 10)),
+      pages: parseInt(document.getElementById("bPages").value || "0", 10) || 0,
       rating: parseInt(document.getElementById("bRating").value || "0", 10),
+      startDate: document.getElementById("bStartDate").value,
+      finishDate: document.getElementById("bFinishDate").value,
+      coverUrl: finalCover,
       facebook: document.getElementById("bFacebook").value.trim(),
       pinterest: document.getElementById("bPinterest").value.trim(),
       emoji: pickedEmoji,
       color: pickedColor
     };
-
     if (editId) {
       const idx = state.books.findIndex(b => b.id === editId);
       if (idx > -1) {
         state.books[idx] = {
-          ...state.books[idx],
-          ...data,
+          ...state.books[idx], ...data,
           fileName: file ? file.name : state.books[idx].fileName,
           fileSize: file ? file.size : state.books[idx].fileSize
         };
       }
     } else {
       state.books.unshift({
-        id,
-        ...data,
-        fileName: file ? file.name : "",
-        fileSize: file ? file.size : 0,
+        id, ...data,
+        fileName: file ? file.name : "", fileSize: file ? file.size : 0,
+        moodboard: [],
+        fbPost: { hook: "", snapshot: "", worked: "", flat: "", rec: "", includeSpoiler: true, spoiler: "" },
         chapters: []
       });
     }
-
     closeModal("bookModal");
     persist(file ? "Book & file saved" : "Book saved");
     renderAll();
@@ -1494,39 +1258,27 @@
     if (!file) return;
     const book = state.books.find(b => b.id === bookId);
     if (!book) return;
-    try {
-      await saveFileToDB(bookId, file);
-      book.fileName = file.name;
-      book.fileSize = file.size;
-      persist("Book file saved");
-      renderAll();
-    } catch (err) {
-      showToast("Unable to store file");
-    }
+    await saveFileToDB(bookId, file);
+    book.fileName = file.name; book.fileSize = file.size;
+    persist("Book file saved");
+    renderAll();
   }
-
   async function openStoredFile(bookId, download = false) {
     const rec = await getFileFromDB(bookId);
     if (!rec || !rec.blob) { showToast("No file found"); return; }
-    const blob = new Blob([rec.blob], { type: rec.type || guessMime(rec.name) });
-    const url = URL.createObjectURL(blob);
+    const url = URL.createObjectURL(new Blob([rec.blob], { type: rec.type || guessMime(rec.name) }));
     if (download) {
-      const a = document.createElement("a");
-      a.href = url;
-      a.download = rec.name || "book-file";
-      a.click();
+      const a = document.createElement("a"); a.href = url; a.download = rec.name || "book-file"; a.click();
     } else {
       window.open(url, "_blank");
     }
     setTimeout(() => URL.revokeObjectURL(url), 60000);
   }
-
   async function removeStoredFile(bookId) {
     const book = state.books.find(b => b.id === bookId);
     if (!book) return;
     await deleteFileFromDB(bookId);
-    book.fileName = "";
-    book.fileSize = 0;
+    book.fileName = ""; book.fileSize = 0;
     persist("File removed");
     renderAll();
   }
@@ -1545,7 +1297,6 @@
     persist("Chapter logged");
     renderAll();
   }
-
   function deleteChapter(bookId, chId) {
     const book = state.books.find(b => b.id === bookId);
     if (!book) return;
@@ -1553,14 +1304,27 @@
     persist("Chapter removed");
     renderAll();
   }
-
+  function handleAddMood(e) {
+    e.preventDefault();
+    const book = state.books.find(b => b.id === state.selectedBookId);
+    if (!book) return;
+    book.moodboard.push({ id: "m_" + Date.now(), url: document.getElementById("moodUrl").value.trim(), cap: document.getElementById("moodCap").value.trim() });
+    persist("Moodboard updated");
+    renderAll();
+  }
+  function deleteMood(bookId, mId) {
+    const book = state.books.find(b => b.id === bookId);
+    if (!book) return;
+    book.moodboard = book.moodboard.filter(m => m.id !== mId);
+    persist("Removed from moodboard");
+    renderAll();
+  }
   async function deleteBook(bookId) {
     await deleteFileFromDB(bookId);
     state.books = state.books.filter(b => b.id !== bookId);
     persist("Book deleted");
     switchMainTab("library");
   }
-
   function saveProfileSettings() {
     state.profile.name = document.getElementById("setProfileName").value.trim() || "Reader";
     state.profile.handle = document.getElementById("setProfileHandle").value.trim() || "@reader";
@@ -1568,57 +1332,11 @@
     persist("Profile saved");
     renderAll();
   }
-
   function toggleTimer() {
     const btn = document.getElementById("timerToggleBtn");
     if (timerInterval) {
-      clearInterval(timerInterval);
-      timerInterval = null;
-      btn.textContent = "Resume Session";
+      clearInterval(timerInterval); timerInterval = null; btn.textContent = "Resume Session";
     } else {
       timerInterval = setInterval(() => {
         timerSeconds++;
-        const m = String(Math.floor(timerSeconds / 60)).padStart(2, "0");
-        const s = String(timerSeconds % 60).padStart(2, "0");
-        document.getElementById("timerDisplay").textContent = `${m}:${s}`;
-      }, 1000);
-      btn.textContent = "Pause";
-    }
-  }
-
-  function saveTimerSession() {
-    const mins = Math.max(1, Math.round(timerSeconds / 60));
-    state.timerMinutes += mins;
-    timerSeconds = 0;
-    document.getElementById("timerDisplay").textContent = "00:00";
-    if (timerInterval) { clearInterval(timerInterval); timerInterval = null; }
-    document.getElementById("timerToggleBtn").textContent = "Start Session";
-    persist(`Added ${mins}m to reading time`);
-    renderAll();
-  }
-
-  function exportBackup() {
-    const blob = new Blob([JSON.stringify(state, null, 2)], { type: "application/json" });
-    const url = URL.createObjectURL(blob);
-    const a = document.createElement("a");
-    a.href = url;
-    a.download = "chapterlog-backup.json";
-    a.click();
-    URL.revokeObjectURL(url);
-    showToast("Backup exported");
-  }
-
-  function escapeHtml(str) {
-    return String(str || "")
-      .replace(/&/g, "&amp;")
-      .replace(/</g, "&lt;")
-      .replace(/>/g, "&gt;")
-      .replace(/"/g, "&quot;");
-  }
-
-  document.getElementById("saveStatusBtn").textContent = `✓ Saved ${state.lastSaved}`;
-  document.getElementById("footerSaved").textContent = `✓ Saved ${state.lastSaved}`;
-  renderAll();
-</script>
-</body>
-</html>
+        document.getElementById("timerDisplay").
